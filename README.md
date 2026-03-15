@@ -6,7 +6,7 @@
 
 ## Description
 
-Ce projet regroupe une série d'exercices pratiques (TP) réalisés dans le cadre d'un cours universitaire de Programmation Orientée Objet. Chaque exercice illustre un ou plusieurs concepts fondamentaux de la POO à travers des exemples concrets et progressifs en Java.
+Ce projet regroupe une série d'exercices pratiques (TP) réalisés dans le cadre d'un cours universitaire de MODÉLISATION UML. Chaque exercice illustre un ou plusieurs concepts fondamentaux de la POO à travers des exemples concrets et progressifs en Java.
 
 ---
 
